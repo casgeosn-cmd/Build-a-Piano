@@ -37,9 +37,9 @@ body {
     z-index: 2;
  }
  .white.active {
-  background-color: #ccc;
+  background-color: #b5aaa5;
  }
 
   .black.active {
-  background-color: #828181;
+  background-color: #773838;
 }
