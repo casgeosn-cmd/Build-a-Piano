@@ -1,0 +1,45 @@
+/* CSS RESET */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* style the body */
+body {
+    background-color:#d3d3d3;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* style piano to use the fleex box */
+
+ .piano {
+    display: flex;
+ }
+ .key {
+    height: calc(var(--width) * 4);
+    width: var(--width);
+ }
+ .white {
+    --width: 100px;
+    background-color:antiquewhite;
+    border: 1px solid #333;
+ }
+ .black {
+    --width: 60px;
+    background-color: brown;
+    margin-left: calc(var(--width) / 2);
+    margin-right: calc(var(--width) / -2);
+    z-index: 2;
+ }
+ .white.active {
+  background-color: #ccc;
+ }
+
+  .black.active {
+  background-color: #828181;
+}
