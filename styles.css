@@ -4,30 +4,66 @@
 *::after {
     box-sizing: border-box;
 }
-/* styling the header*/
-head {
-   padding: 60px;
-   text-align: center;
-   background-color: #773838;
-   color: bisque;
-   font-size:medium;
+/* styling the header
+ header code came from https://www.w3schools.com/howto/default.asp*/
+ header {
+    padding: 20px;
+    text-align: center;
+    align-items:center;
+    background-color:brown;
+    color: bisque;
+    font-size: 40px;
+    display: outside;
+    margin: 10;
+   }
+hr.border  {
+       border-top-style: dashed;
+       border-color:brown;
+       border-width: 5px;
+       border-top: 5px 
+      /* courtesy of https://www.w3schools.com/howto/default.asp */
 }
 /* style the body */
 body {
     background-color:#d3d3d3;
-    margin: 0;
+    align-self: center;
+    margin: 0%;
     min-height: 100vh;
-    display: flex;
     justify-content: center;
     align-items: center;
-}
-canvas{
-   display: block;
+    margin-left: 5%;
+    margin-right: 5%;
+    
 }
 
+ footer {
+   /* All footer code was used from https://www.w3schools.com/howto/howto_css_fixed_footer.asp tutorial */
+   padding-top: 0%;
+   background-color:brown;
+   border: 2px solid #d3d3d3; 
+   color:bisque; 
+   left: 0;
+   bottom: 0;
+   width: 100%;
+   text-align: center;
+   margin: 0%
+}
+ 
+.instructionBox {
+    padding-top: 0%;
+    margin: auto;
+    color: brown;
+    font-size:18px ;
+    text-align: center;
+    width: 100%;
+
+}
 /* style piano to use the fleex box */
  .piano {
-    display: flex;
+    text-align: center;
+    display:flex;
+    margin: auto;
+
  }
  .key {
     height: calc(var(--width) * 4);
@@ -36,7 +72,7 @@ canvas{
  .white {
     --width: 100px;
     background-color:antiquewhite;
-    border: 1px solid #333;
+    border: 2px solid brown;
  }
  .black {
     --width: 60px;
