@@ -5,6 +5,7 @@ keys.forEach((key) => {
 });
 
 function playNote(key) {
+    
     const noteAudio = document.getElementById(key.dataset.note);
     noteAudio.currentTime = 0;
     /* plays the note */
@@ -15,7 +16,7 @@ function playNote(key) {
     noteAudio.addEventListener('ended', () => {
         key.classList.remove('active');
     });
-    
+
 if (e.repeat) {
     return;
 }

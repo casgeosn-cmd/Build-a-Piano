@@ -14,9 +14,11 @@ body {
     justify-content: center;
     align-items: center;
 }
+canvas{
+   display: block;
+}
 
 /* style piano to use the fleex box */
-
  .piano {
     display: flex;
  }
