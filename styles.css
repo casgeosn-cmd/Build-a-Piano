@@ -4,7 +4,14 @@
 *::after {
     box-sizing: border-box;
 }
-
+/* styling the header*/
+head {
+   padding: 60px;
+   text-align: center;
+   background-color: #773838;
+   color: bisque;
+   font-size:medium;
+}
 /* style the body */
 body {
     background-color:#d3d3d3;
