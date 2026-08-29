@@ -1,3 +1,6 @@
+/*connecting the audio file to the icon/button to mouse-click so the audio plays*/
+
+
 const keys = document.querySelectorAll('.key');
 
 keys.forEach((key) => {
